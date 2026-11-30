@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Research
+title: Undergraduate Research
 ---
 
-# My Research
+# My Research Projects
 
 ## Parameterized Algorithms
 
