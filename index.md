@@ -9,7 +9,7 @@ title: About
     <p>Doctoral student · Max Planck Institute for Software Systems</p>
     <a href="mailto:trubab@mpi-sws.org">trubab@mpi-sws.org</a>
   </div>
-  <img src="{{ '/assets/Me.jpg' | relative_url }}"
+  <img src="{{ '/assets/me.jpg' | relative_url }}"
        alt="Tamzid Morshed Rubab"
        width="144" height="176">
 </div>
