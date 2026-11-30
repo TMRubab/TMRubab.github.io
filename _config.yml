@@ -5,3 +5,10 @@ favicon: /assets/profile.jpg
 
 plugins:
   - jekyll-sitemap
+
+header_pages:
+  - index.md
+  - curr_research.md
+  - publications.html
+  - prev_research.md
+  
