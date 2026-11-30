@@ -3,7 +3,7 @@ layout: default
 title: Undergraduate Research
 ---
 
-# My Research Projects
+# {{ page.title }}
 
 ## Parameterized Algorithms
 
