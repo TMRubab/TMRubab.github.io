@@ -3,7 +3,7 @@ layout: default
 title: Current Research
 ---
 
-# My Research Projects
+# {{ page.title }}
 
 ## Automata Theory
 
