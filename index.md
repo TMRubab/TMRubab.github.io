@@ -3,15 +3,16 @@ layout: default
 title: About
 ---
 
-# Welcome to My Personal Website
-
-<p align="center">
-  <img src="assets/Me.jpg" alt="Profile Photo" width="160" height="200" style="border-radius: 50%;"/>
-</p>
-
-### Contact
-
-trubab@mpi-sws.org
+<div class="profile">
+  <div>
+    <h1>Tamzid Morshed Rubab</h1>
+    <p>Doctoral student · Max Planck Institute for Software Systems</p>
+    <a href="mailto:trubab@mpi-sws.org">trubab@mpi-sws.org</a>
+  </div>
+  <img src="{{ '/assets/Me.jpg' | relative_url }}"
+       alt="Tamzid Morshed Rubab"
+       width="144" height="176">
+</div>
 
 ## About Me
 Hi, my name is Tamzid Morshed Rubab. My research interests lie in theoretical computer science, particularly automata theory, logic, and verification. I am a second year doctoral student at MPI-SWS. I am part of the Rigorous Software Engineering group under the supervision of <a href = "https://people.mpi-sws.org/~rupak/">Dr. Rupak Majumdar</a>. My current research with <a href = "https://arbalan96.github.io/">Dr. A. R. Balasubramanian</a> focuses on automata theory, particularly reachability, coverability, and related problems in vector addition systems with states (VASS) and its various extensions. In addition, I am working with <a href = "https://hycodev.com/ssoudjani">Dr. Sadegh Soudjani</a> on data-driven verification and control synthesis for stochastic systems. Please checkout my [Current Research](curr_research.md) and [Publications](publications.html) for further details.
